@@ -1,0 +1,93 @@
+body{
+    font-family: Arial;
+    margin: 4px;
+    padding: 2px;
+}
+.header {
+    background-color: black;
+    color:orange;
+    text-decoration: underline;
+    padding: 15px;
+}
+.menu {
+    text-decoration: underline;
+    text-transform: capitalize;
+    list-style-type:disc;
+    color: orange;
+    text-align: right;
+}
+.menu li {
+    display: inline;
+    margin-right: 15px;
+}
+.menu a {
+    color: orange;
+    text-decoration:underline;
+}
+/* HERO */
+.hero {
+    background-color: gray;
+    color: black;
+    text-align: center;
+    padding: 40px;
+}
+.hero button {
+    padding: 10px;
+    background-color: black;
+    color:  green;
+    border: none;
+    text-decoration: underline;
+    text-transform: capitalize;
+}
+/* SERVICES */
+.services {
+    background-color: gray;
+    color:black;
+    padding: 30px;
+    text-align:center;
+}
+.box { 
+    border: 1px solid black;
+    padding: 15px;
+    margin: 10px;
+}
+/* ABOUT */
+.about {
+    text-decoration: underline;
+    text-transform: capitalize;
+    color: orange;
+    background-color:black;
+    padding: 30px;
+    text-align: center;
+}
+/* CONTACT */
+.contact {
+    text-align: center;
+    padding: 30px;
+    text-transform: capitalize;
+    text-decoration: underline;
+    background-color: gray;
+    color: rgb(51, 30, 2);
+}
+input, textarea {
+    width: 300px;
+}
+/* FOOTER */
+.footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.portfolio {
+    color:green;
+    text-decoration: underline;
+    text-transform: capitalize;
+    text-align: center;
+    background-color:darkcyan;
+    padding: 30px;
+}
+.portfolio img {
+    margin: 10px;
+    border: 1px solid black;
+}
